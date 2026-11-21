@@ -1,3 +1,4 @@
 alias libUpdates = ; dependencyUpdates; reload plugins; dependencyUpdates ; reload return;
 alias fmt = ; scalafmtAll ; scalafmtSbt
 alias fmtcheck = ; scalafmtCheckAll; scalafmtSbtCheck
+alias cleanAll = ; clearCaches ; cleanFiles ; clean ; cleanFull
